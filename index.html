@@ -7,17 +7,43 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Navigation -->
+
+    <!-- Navigation with Dropdown -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
             <div class="logo">MINI CAMS</div>
             <ul class="nav-links">
-                <li><a href="#features">Features</a></li>
-                <li><a href="#specs">Specifications</a></li>
+                <li><a href="#home">Home</a></li>
+                <li class="dropdown">
+                    <span class="dropdown-toggle">Product ▾</span>
+                    <ul class="dropdown-menu">
+                        <li><a href="#wearable">Wearable Design</a></li>
+                        <li><a href="#video">Versatile Creation</a></li>
+                        <li><a href="#compact">Compact Power</a></li>
+                        <li><a href="#quality">20MP</a></li>
+                        <li><a href="#led">LED</a></li>
+                        <li><a href="#features">Features</a></li>
+                    </ul>
+                </li>
+                <li><a href="#specs">Specs</a></li>
                 <li><a href="#reviews">Reviews</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#shop" class="nav-cta">Shop Now</a></li>
+                <div class="nav-icons">
+                    <a href="#account" class="nav-icon" aria-label="Account">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </a>
+                    <a href="#cart" class="nav-icon cart-icon" aria-label="Shopping Bag">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                            <line x1="3" y1="6" x2="21" y2="6"/>
+                            <path d="M16 10a4 4 0 0 1-8 0"/>
+                        </svg>
+                    </a>
+                </div>
             </ul>
+
             <div class="mobile-menu-btn" id="mobileMenuBtn">
                 <span></span>
                 <span></span>
@@ -39,7 +65,7 @@
                 <h1 class="hero-title">Capture moments in timeless style</h1>
                 <p class="hero-description">A wearable camera that combines vintage aesthetics with modern technology. Perfect for creators who value both form and function.</p>
                 <div class="hero-buttons">
-                    <a href="#shop" class="btn btn-primary">Explore Collection</a>
+                    <a href="#shop" class="btn btn-primary">Buy Now</a>
                     <a href="#features" class="btn btn-secondary">Learn More</a>
                 </div>
                 <div class="hero-stats">
@@ -110,7 +136,7 @@
     </section>
 
     <!-- Wearable Fashion Section -->
-    <section class="section section-alt">
+    <section class="section section-alt" id="wearable">
         <div class="container">
             <div class="split-content split-reverse">
                 <div class="split-image" data-animate="right">
@@ -135,7 +161,7 @@
     </section>
 
     <!-- Video & Images Section -->
-    <section class="section camera-feature-section">
+    <section class="section camera-feature-section" id="video">
         <div class="container">
             <div class="split-content">
                 <div class="split-text" data-animate="left">
@@ -161,7 +187,7 @@
     </section>
 
     <!-- Camera Display Section -->
-    <section class="section section-alt">
+    <section class="section section-alt" id="compact">
         <div class="container">
             <div class="split-content">
                 <div class="split-image" data-animate="left">
@@ -189,7 +215,7 @@
         </div>
     </section>
 
-    <section class="section quality-section">
+    <section class="section quality-section" id="quality">
         <div class="quality-parallax-container">
             <div class="parallax-columns">
                 <div class="parallax-column" data-images='["demo_1.webp","demo_4.webp","demo_7.webp","demo_1.webp","demo_4.webp","demo_7.webp"]'>
@@ -219,15 +245,15 @@
             </div>
             <div class="quality-backdrop"></div>
             <div class="quality-content">
-                <span class="section-label">Image Quality</span>
+
                 <h2 class="section-heading">20 Million Pixels</h2>
                 <p class="section-subheading">High image quality and real texture</p>
                 <p class="quality-description-text">Capture stunning detail with our advanced 20-megapixel sensor.</p>
             </div>
         </div>
     </section>
-    <!-- LED Fill Light Section -->
-    <section class="led-section">
+<!-- LED Fill Light Section -->
+    <section class="led-section" id="led">
         <div class="container">
             <div class="section-header" data-animate="fade">
                 <span class="section-label light-label">Night Photography</span>
@@ -235,8 +261,24 @@
                 <p class="section-subheading light-subheading">Outstanding at night - The built-in LED light is easy to use</p>
             </div>
             <div class="led-content">
-                <div class="led-image-container" data-animate="scale">
-                    <div class="image-placeholder led-placeholder">LED Light Demo<br>Night Photography<br>900x600px<br>Low-light Example</div>
+                <div class="led-comparison-slider">
+                    <div class="comparison-container">
+                        <img src="light.jpg" alt="With LED Light" class="comparison-image-after">
+                        <div class="comparison-overlay">
+                            <img src="dark.jpg" alt="Without LED Light" class="comparison-image-before">
+                        </div>
+                        <div class="comparison-slider-handle">
+                            <div class="slider-line"></div>
+                            <div class="slider-button">
+                                <span class="slider-arrow">‹</span>
+                                <span class="slider-arrow">›</span>
+                            </div>
+                        </div>
+                        <div class="comparison-labels">
+                            <span class="label-before">Without LED</span>
+                            <span class="label-after">With LED Light</span>
+                        </div>
+                    </div>
                 </div>
                 <div class="led-specs-container">
                     <div class="led-spec" data-animate="left">
@@ -275,42 +317,80 @@
             <div class="features-grid">
                 <div class="feature-card" data-animate="fade">
                     <div class="feature-icon-wrapper">
-                        <div class="feature-icon">20MP</div>
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
                     </div>
                     <h3 class="feature-title">High Resolution</h3>
                     <p class="feature-description">Capture stunning images with exceptional detail and natural color reproduction</p>
                 </div>
                 <div class="feature-card" data-animate="fade">
                     <div class="feature-icon-wrapper">
-                        <div class="feature-icon">VIDEO</div>
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="23 7 16 12 23 17 23 7"/>
+                                <rect x="1" y="5" width="15" height="14" rx="2"/>
+                            </svg>
+                        </div>
                     </div>
                     <h3 class="feature-title">Video Recording</h3>
                     <p class="feature-description">Record smooth, high-quality video for vlogs, memories, and creative projects</p>
                 </div>
                 <div class="feature-card" data-animate="fade">
                     <div class="feature-icon-wrapper">
-                        <div class="feature-icon">LED</div>
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="5"/>
+                                <line x1="12" y1="1" x2="12" y2="3"/>
+                                <line x1="12" y1="21" x2="12" y2="23"/>
+                                <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+                                <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+                                <line x1="1" y1="12" x2="3" y2="12"/>
+                                <line x1="21" y1="12" x2="23" y2="12"/>
+                                <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+                                <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                            </svg>
+                        </div>
                     </div>
                     <h3 class="feature-title">Fill Light</h3>
                     <p class="feature-description">Built-in lighting for perfect shots in any environment, day or night</p>
                 </div>
                 <div class="feature-card" data-animate="fade">
                     <div class="feature-icon-wrapper">
-                        <div class="feature-icon">RETRO</div>
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polyline points="12 6 12 12 16 14"/>
+                            </svg>
+                        </div>
                     </div>
                     <h3 class="feature-title">Vintage Design</h3>
                     <p class="feature-description">Classic retro aesthetics that make a statement wherever you go</p>
                 </div>
                 <div class="feature-card" data-animate="fade">
                     <div class="feature-icon-wrapper">
-                        <div class="feature-icon">WEAR</div>
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                        </div>
                     </div>
                     <h3 class="feature-title">Wearable</h3>
                     <p class="feature-description">Compact and portable design that fits your lifestyle perfectly</p>
                 </div>
                 <div class="feature-card" data-animate="fade">
                     <div class="feature-icon-wrapper">
-                        <div class="feature-icon">EASY</div>
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                                <polyline points="14 2 14 8 20 8"/>
+                                <line x1="9" y1="15" x2="15" y2="15"/>
+                            </svg>
+                        </div>
                     </div>
                     <h3 class="feature-title">User Friendly</h3>
                     <p class="feature-description">Intuitive controls make professional photography accessible to everyone</p>
@@ -323,7 +403,6 @@
     <section class="section specs-section" id="specs">
         <div class="container">
             <div class="section-header" data-animate="fade">
-                <span class="section-label">Technical Details</span>
                 <h2 class="section-heading centered">Technical Specifications</h2>
                 <p class="section-subheading">Built with precision and care</p>
             </div>
@@ -382,53 +461,38 @@
         </div>
     </section>
 
-    <!-- Reviews Section -->
+<!-- Reviews Section -->
     <section class="section reviews-section" id="reviews">
         <div class="container">
             <div class="section-header" data-animate="fade">
-                <span class="section-label">Testimonials</span>
-                <h2 class="section-heading centered">What our customers say</h2>
-                <p class="section-subheading">Loved by photographers and creators worldwide</p>
+                <h2 class="section-heading centered">Real Customer Reviews</h2>
+                <p class="section-subheading">Trusted by thousands of creators worldwide</p>
             </div>
-            <div class="reviews-grid">
-                <div class="review-card" data-animate="fade">
-                    <div class="review-header">
-                        <div class="reviewer-image">
-                            <div class="image-placeholder small-placeholder">Sarah<br>80x80px</div>
-                        </div>
-                        <div class="reviewer-info">
-                            <span class="reviewer-name">Sarah Mitchell</span>
-                            <span class="reviewer-title">Travel Photographer</span>
-                        </div>
-                    </div>
-                    <div class="stars">★★★★★</div>
-                    <p class="review-text">"Absolutely love this camera! The vintage design gets compliments everywhere I go, and the image quality is outstanding. It's become my go-to for daily photography. The wearable design means I never miss a moment."</p>
+            
+            <div class="review-vortex-container">
+                <div class="review-vortex" id="reviewVortex">
+                    <!-- Review cards will be generated by JavaScript -->
                 </div>
-                <div class="review-card" data-animate="fade">
-                    <div class="review-header">
-                        <div class="reviewer-image">
-                            <div class="image-placeholder small-placeholder">James<br>80x80px</div>
-                        </div>
-                        <div class="reviewer-info">
-                            <span class="reviewer-name">James Kim</span>
-                            <span class="reviewer-title">Content Creator</span>
-                        </div>
+                
+                <div class="review-stats">
+                    <div class="review-stat">
+                        <span class="review-stat-number">4.8</span>
+                        <span class="review-stat-label">Rating</span>
                     </div>
-                    <div class="stars">★★★★★</div>
-                    <p class="review-text">"The LED fill light is a game changer for night photography. I can capture beautiful moments even in low light. The battery life is impressive and the retro aesthetic fits my brand perfectly."</p>
+                    <div class="review-stat">
+                        <span class="review-stat-number">3,247</span>
+                        <span class="review-stat-label">Reviews</span>
+                    </div>
+                    <div class="review-stat">
+                        <span class="review-stat-number">96%</span>
+                        <span class="review-stat-label">Satisfied</span>
+                    </div>
                 </div>
-                <div class="review-card" data-animate="fade">
-                    <div class="review-header">
-                        <div class="reviewer-image">
-                            <div class="image-placeholder small-placeholder">Emma<br>80x80px</div>
-                        </div>
-                        <div class="reviewer-info">
-                            <span class="reviewer-name">Emma Laurent</span>
-                            <span class="reviewer-title">Fashion Blogger</span>
-                        </div>
-                    </div>
-                    <div class="stars">★★★★★</div>
-                    <p class="review-text">"Perfect blend of style and functionality. The 20MP sensor produces incredibly sharp images, and the retro aesthetic matches my personal style perfectly. This camera is both a tool and an accessory."</p>
+                
+                <div class="review-detail-card" id="reviewDetailCard">
+                    <div class="detail-stars"></div>
+                    <div class="detail-username"></div>
+                    <div class="detail-text"></div>
                 </div>
             </div>
         </div>
@@ -445,14 +509,14 @@
                 <span class="cta-label">Limited Time Offer</span>
                 <h2 class="cta-heading">Get yours today</h2>
                 <div class="price-container">
-                    <span class="price-old">$199.99</span>
-                    <span class="price-current">$149.99</span>
-                    <span class="price-save">Save $50</span>
+                    <span class="price-old">$50.00</span>
+                    <span class="price-current">$39.99</span>
+                    <span class="price-save">Save $10</span>
                 </div>
                 <p class="cta-description">Free worldwide shipping • 30-day money-back guarantee • 1-year warranty</p>
                 <div class="cta-buttons">
-                    <button class="btn btn-large btn-primary">Add to Cart</button>
-                    <button class="btn btn-large btn-secondary">Learn More</button>
+                    <button class="btn btn-large btn-primary">Checkout</button>
+                    <button class="btn btn-large btn-secondary">Add to Cart</button>
                 </div>
                 <div class="cta-features">
                     <span>✓ In Stock</span>
@@ -502,6 +566,114 @@
             </div>
         </div>
     </footer>
+<!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-backdrop"></div>
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h2>Shopping Bag</h2>
+                <button class="cart-close" id="cartClose">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"/>
+                        <line x1="6" y1="6" x2="18" y2="18"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="cart-content">
+                <div class="cart-empty">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <path d="M16 10a4 4 0 0 1-8 0"/>
+                    </svg>
+                    <h3>Your bag is empty.</h3>
+                    <a href="#shop" class="shop-now-btn">Shop Now</a>
+                </div>
+                <!-- Cart items will go here when added -->
+            </div>
+        </div>
+    </div>
+    <!-- Product Selection Modal -->
+    <div class="product-modal" id="productModal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"/>
+                    <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+            </button>
+            
+            <div class="modal-body">
+                <div class="modal-left">
+                    <div class="image-gallery">
+                        <div class="thumbnail-sidebar" id="thumbnailSidebar">
+                            <!-- Thumbnails will be generated by JS -->
+                        </div>
+                        <div class="main-image-container">
+                            <div class="magnify-container" id="magnifyContainer">
+                                <img src="product_1.webp" alt="Mini Cam" id="mainProductImage" class="main-product-img">
+                                <div class="magnify-glass" id="magnifyGlass"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+<div class="modal-right">
+                    <h2 class="product-modal-title">Mini Cam S150</h2>
+                    <div class="product-price">
+                        <span class="price-strike">$50.00</span>
+                        <span class="price-main">$39.99</span>
+                    </div>
+                    
+                    <div class="color-selection">
+                        <label class="selection-label">Color</label>
+                        <div class="color-options">
+                            <div class="color-option active" data-color="brown" data-start-index="0">
+                                <div class="color-circle" style="background: #8b6f47;"></div>
+                                <span>Brown</span>
+                            </div>
+                            <div class="color-option" data-color="black" data-start-index="2">
+                                <div class="color-circle" style="background: #1a1a1a;"></div>
+                                <span>Black</span>
+                            </div>
+                            <div class="color-option" data-color="white" data-start-index="4">
+                                <div class="color-circle" style="background: #f5f1eb;"></div>
+                                <span>White</span>
+                            </div>
+                            <div class="color-option" data-color="green" data-start-index="6">
+                                <div class="color-circle" style="background: #4a6741;"></div>
+                                <span>Green</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-features">
+                        <div class="feature-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            <span>20MP High Resolution</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            <span>1080P Video Recording</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"/>
+                            </svg>
+                            <span>LED Fill Light</span>
+                        </div>
+                    </div>
+                    
+                    <button class="modal-add-btn" id="modalAddToCart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
